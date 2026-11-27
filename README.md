@@ -1,6 +1,8 @@
 # LeanInfoTheory Blueprint
 
-This repository publishes the HTML and PDF Blueprint generated from [LeanInfoTheory](https://github.com/serhatemrecoban/LeanInfoTheory). The source project owns the content. The `site/` directory contains the current landing page and the versioned editions.
+[Read the LeanInfoTheory Blueprint](https://serhatemrecoban.github.io/LeanInfoTheory-Blueprint/) to browse and search the mathematical statements in the latest release. Each entry links to its Lean API declaration and source. The v0.3.0 edition includes 918 entries in 77 supported modules and a [complete PDF](https://serhatemrecoban.github.io/LeanInfoTheory-Blueprint/v0.3.0/blueprint.pdf).
+
+The [LeanInfoTheory source project](https://github.com/serhatemrecoban/LeanInfoTheory/tree/master/blueprint) maintains the mathematical text and generator. This repository serves the generated files from `site/`.
 
 ## Publish a reviewed site
 
